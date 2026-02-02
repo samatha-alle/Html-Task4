@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Pass Application</title>
+</head>
+<body>
+    <form action="./result.html">
+    <center>
+         <img src="TSRTC IMAGE.jpeg", alt="image1">
+    </center>   
+    <fieldset>
+        <legend>Applicant Details</legend>
+        
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      
+        <label for="fathername">Father's Name:</label>
+        <input type="text" id="fathername" name="fathername">
+        <br>
+        <br>
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+        <label for="">Gender:</label>
+        <label for="male">Male:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="female">Female:</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <br>
+        <br>
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age">
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <label for="aadhaarno">Aadhaar No:</label>
+        <input type="number" id="aadhaarno" name="aadhaarno">
+        <br>
+        <br>
+        <label for="whatsappno">Whatsapp No:</label>
+        <input type="tel" id="whatsappno" name="whatsappno">
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <label for="emailid">E-mail Id:</label>
+        <input type="email" id="emailid" name="emailid">
+        <br>
+        <br>
+        <label for="photo">Photo:</label>
+        <input type="file" id="photo" name="photo">
+
+    </fieldset>
+    <br>
+   
+    <fieldset>
+        <legend>Residential Address Details</legend>
+        <label for="Applicants address">Applicant's Address:</label>
+        <textarea name="text" id="Applicant address"></textarea>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <label for="district">District:</label>
+        <select name="district" id="district">
+            <option value="S" disabled selected>-----SELECT-----</option>
+            <option value="D1">ADILABAD</option>
+            <option value="D2">BHADRADRI</option>
+            <option value="D3">HYDERABAD</option>
+            <option value="D4">KARIMNAGAR</option>
+            <option value="D5">RAJANNA SIRCILLA</option>
+            <option value="D6">SIDDIPET</option>
+        </select>
+        <br>
+        <br>
+        <label for="mandal">Mandal:</label>
+        <select name="mandal" id="mandal">
+            <option value="S" disabled selected>-----SELECT-----</option>
+            <option value="D1">ADILABAD Rural</option>
+            <option value="D2">BHADRADRI</option>
+            <option value="D3">HYDERABAD</option>
+            <option value="D4">KARIMNAGAR</option>
+            <option value="D5">RAJANNA SIRCILLA</option>
+            <option value="D6">SIDDIPET</option>
+        </select>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <label for="village">Village:</label>
+        <select name="village" id="village">
+            <option value="S" disabled selected>-----SELECT-----</option>
+            <option value="D1">ADILABAD Rural</option>
+            <option value="D2">BHADRADRI</option>
+            <option value="D3">HYDERABAD</option>
+            <option value="D4">KARIMNAGAR</option>
+            <option value="D5">RAJANNA SIRCILLA</option>
+            <option value="D6">SIDDIPET</option>
+        </select>
+        <br>
+        <br>
+        <label for="pincode">Pincode:</label>
+        <input type="number" id="pincode" name="pincode">
+    </fieldset>
+   
+    <br>
+    <fieldset>
+        <legend>Pass Type Details</legend>
+        <label for="city">City:</label>
+        <select name="city" id="city">
+            <option value="S" disabled selected>-----SELECT-----</option>
+            <option value="c1">HYDERABAD</option>
+            <option value="c2">CHENNAI</option>
+            <option value="c3">BANGALORE</option>
+            <option value="c4">DELHI</option>
+            <option value="c5">MUMBAI</option>
+            <option value="c6">KOLKATA</option>
+        </select>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <label for="passtype">Pass Type:</label>
+        <select name="passtype" id="passtype">
+            <option value="S" disabled selected>-----SELECT-----</option>
+            <option value="c1">student pass</option>
+            <option value="c2">MST</option>
+            <option value="c3">GBT</option>
+            <option value="c4">Pushpak pass</option>
+        </select>
+        <br>
+        <br>
+        <label for="placedistrict">From Place District:</label>
+        <select name="placedistrict" id="placedistrict">
+            <option value="S" disabled selected>-----SELECT-----</option>
+            <option value="D1">ADILABAD</option>
+            <option value="D2">BHADRADRI</option>
+            <option value="D3">HYDERABAD</option>
+            <option value="D4">KARIMNAGAR</option>
+            <option value="D5">RAJANNA SIRCILLA</option>
+            <option value="D6">SIDDIPET</option>
+        </select>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <label for="placedistrict">To Place District:</label>
+        <select name="placedistrict" id="placedistrict">
+            <option value="S" disabled selected>-----SELECT-----</option>
+            <option value="D1">ADILABAD</option>
+            <option value="D2">BHADRADRI</option>
+            <option value="D3">HYDERABAD</option>
+            <option value="D4">KARIMNAGAR</option>
+            <option value="D5">RAJANNA SIRCILLA</option>
+            <option value="D6">SIDDIPET</option>
+        </select>
+        <br>
+        <br>
+        <label for="placedistrict">From Place:</label>
+        <input type="text" id="placedistrict" name="placedistrict">
+        
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <label for="placedistrict">To Place:</label>
+        <input type="text" id="placedistrict" name="placedistrict">
+        
+    </fieldset>
+    <br>
+    <fieldset>
+         <legend>Mode of Payment & Pass Collection</legend>
+        <label for="Payment">Payment Mode:</label>
+        <select name="Payment" id="Payment">
+            <option value="S" disabled selected>-----Select Payment Mode-----</option>
+            <option value="c1">Credit Card</option>
+            <option value="c2">Debit Card</option>
+            <option value="c3">Digital wallet</option>
+            <option value="c4">UPI</option>
+            <option value="c5">Bank transfer</option>
+            <option value="c6">Cash</option>
+
+        </select>
+        <br>
+        <br>
+        <label for="pass delivery mode">Pass Delivery Mode:</label>
+        <select name="pass delivery mode" id="pass delivery mode">
+            <option value="S" disabled selected>-----Select Pass Delivery Mode-----</option>
+            <option value="D1">Self collection</option>
+            <option value="D2">By Post/Courier</option>
+        </select>
+        <br>
+        <br>
+        <label for="collect pass">Center at which you want to collect pass:</label>
+        <select name="collect pass" id="collect pass">
+            <option value="S" disabled selected>-----SELECT-----</option>
+            <option value="D1">Bus pass counter</option>
+            <option value="D2">depot</option>
+            <option value="D3">RTC center</option>
+        </select>
+    </fieldset>
+    <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input type="text" value="OGhxgF" readonly>
+    <br>
+    <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input type="text" placeholder="enter captacha" required pattern="OGhxgF">
+    <br>
+    <br>
+
+    &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input type="submit" value="submit">
+     
+    </form>
+</body>
+</html>
